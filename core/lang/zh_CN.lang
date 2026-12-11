@@ -1,0 +1,7 @@
+# 星落核心 · 简体中文语言文件
+# {0} 为玩家名占位符；§e / §c 为 MC 颜色码
+join.message=§e{0} 加入了服务器
+leave.message=§e{0} 退出了服务器
+command.unknown=§c未知指令: {0}，输入 /help
+command.kick.usage=§c用法: /kick <玩家>
+command.kick.offline=§c玩家不在线: {0}
