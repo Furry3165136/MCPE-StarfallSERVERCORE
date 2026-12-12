@@ -1,1 +1,5 @@
-# MCPE-StarfallSERVERCORE
+# StarfallSERVERCORE(星落服务器核心) | 一款开源便携核心, 仅支持PE0.14.3
+
+>⚠警告: 当前核心还处于早期开发阶段，不适合投入实际使用包括长期开服
+
+QQ群：439565955
