@@ -8,13 +8,20 @@
 
 QQ群：439565955
 
+
 最低配置要求
+
 CPU: MTK MT6735 | 高通骁龙800 | Kirin620 | Exynos 5800 | SC9832E | Intel Celeron G540 | Core i3 530 | AMD 速龙 64 x2 5000+
+
 RAM: 128~320MB(DDR2 2GBx1 | LPDDR2 2GB)
+
 ROM: 5MB(没JAVA额外需要350MB)
+
 OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
 
+
 不支持的
+
 OS: IOS全版本 Android6.0以下 Windows 2000/XP以下
 
 >别直接打包下载（那都是旧的），最好下载已发行的，
