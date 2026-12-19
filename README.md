@@ -20,7 +20,7 @@ ROM: 5MB(没JAVA额外需要350MB)
 OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
 
 
-不支持的
+<h4>不支持的</h4>
 
 OS: IOS全版本 Android6.0以下 Windows 2000/XP以下<br>服务商: 土豆公益
 
