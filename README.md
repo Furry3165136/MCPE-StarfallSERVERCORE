@@ -9,18 +9,12 @@
 QQ群：439565955
 
 
-最低配置要求
+<h5>最低配置要求</h5>
 
-CPU: MTK MT6735 | 高通骁龙800 | Kirin620 | Exynos 5800 | SC9832E | Intel Celeron G540 | Core i3 530 | AMD 速龙 64 x2 5000+
-
-RAM: 128~320MB(DDR2 2GBx1 | LPDDR2 2GB)
-
-ROM: 5MB(没JAVA额外需要350MB)
-
-OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
+CPU: MTK MT6735 | 高通骁龙800 | Kirin620 | Exynos 5800 | SC9832E | Intel Celeron G540 | Core i3 530 | AMD 速龙 64 x2 5000+<br>RAM: 128~320MB(DDR2 2GBx1 | LPDDR2 2GB)<br>ROM: 5MB(没JAVA额外需要350MB)<br>OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
 
 
-<h4>不支持的</h4>
+<h5>不支持的</h5>
 
 OS: IOS全版本 Android6.0以下 Windows 2000/XP以下<br>服务商: 土豆公益
 
