@@ -22,7 +22,6 @@ OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
 
 不支持的
 
-OS: IOS全版本 Android6.0以下 Windows 2000/XP以下\n
-服务商: 土豆公益
+OS: IOS全版本 Android6.0以下 Windows 2000/XP以下<br>服务商: 土豆公益
 
 >别直接打包下载（那都是旧的），最好下载已发行的，
