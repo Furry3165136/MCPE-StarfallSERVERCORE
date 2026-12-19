@@ -16,6 +16,6 @@ CPU: MTK MT6735 | 高通骁龙800 | Kirin620 | Exynos 5800 | SC9832E | Intel Cel
 
 <h5>不支持的</h5>
 
-OS: IOS全版本 Android6.0以下 Windows 2000/XP以下<br>服务商: 土豆公益
+服务商: 土豆公益<br>OS: IOS全版本 Android6.0以下 Windows 2000/XP以下
 
 >别直接打包下载（那都是旧的），最好下载已发行的，
