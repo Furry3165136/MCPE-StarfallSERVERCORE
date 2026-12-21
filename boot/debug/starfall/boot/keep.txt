@@ -1,0 +1,21 @@
+# StarfallCORE 恢复出厂设置保留清单
+#
+# keep=<文件>    保留单个文件（精确路径）
+# kafitd=<目录>  Keep all files in the directory
+#                保留该目录内全部文件（含子目录），用于运行支撑目录
+#
+# 注释行与空行忽略；路径相对服务端根目录，./ 可省
+# 当前版本核心文件由 boot/debug/starfall/boot/manifest.txt 精确列出：
+# 不在清单里的上一版遗留文件会在出厂时被清掉，服务器目录保持干净。
+
+kafitd=./boot
+kafitd=./runtime
+
+keep=./server.jar
+keep=./start_A.sh
+keep=./start_L.sh
+keep=./server.properties
+keep=./core/build.prop
+keep=./core/version
+# 单点保留示例：核心 class 不会被全删波及
+keep=./core/starfall/core/StarfallServer$About.class
