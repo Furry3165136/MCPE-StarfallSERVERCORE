@@ -1,7 +1,0 @@
-# StarfallCORE · English language file
-# {0} is the player-name placeholder; §e / §c are MC color codes
-join.message=§e{0} joined the game
-leave.message=§e{0} left the game
-command.unknown=§cUnknown command: {0}, type /help
-command.kick.usage=§cUsage: /kick <player>
-command.kick.offline=§cPlayer not online: {0}
