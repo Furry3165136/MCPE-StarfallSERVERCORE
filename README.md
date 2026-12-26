@@ -11,7 +11,7 @@ QQ群：439565955
 
 <h5>最低配置要求</h5>
 
-CPU: MTK MT6735 | 高通骁龙800 | Kirin620 | Exynos 5800 | SC9832E | Intel Celeron G540 | Core i3 530 | AMD 速龙 64 x2 5000+<br>RAM: 128~320MB(DDR2 2GBx1 | LPDDR2 2GB)<br>ROM: 5MB(没JAVA额外需要350MB)<br>OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
+CPU: MTK MT6735 | 高通骁龙800 | Kirin620 | Exynos 5800 | SC9832E | Intel Celeron G540 | Core i3 530 | AMD 速龙 64 x2 5000+<br>RAM: 128~320MB(DDR2 2GBx1 | LPDDR2 2GB)<br>ROM: 30MB(没JAVA额外需要350MB)<br>OS: Windows Vista x64 | Android7.0 x64 | Linux4.0
 
 
 <h5>不支持的</h5>
